@@ -1,4 +1,4 @@
-# Hi, I'm Kristián Ragančík 👋
+# Hi, I'm Kristián Ragančík
 
 Software & AI Developer based in **Košice, Slovakia**, focused on building reliable web applications, on-premise AI systems, and reproducible NLP/ML pipelines with emphasis on **clean architecture, automated testing, and application security**.
 
